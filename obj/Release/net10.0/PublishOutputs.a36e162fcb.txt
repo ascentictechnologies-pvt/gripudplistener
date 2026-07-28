@@ -1,0 +1,12 @@
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/GoIpSmsServer
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/appsettings.Development.json
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/appsettings.json
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/GoIpSmsServer.dll
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/GoIpSmsServer.deps.json
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/GoIpSmsServer.runtimeconfig.json
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/GoIpSmsServer.pdb
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/Microsoft.Extensions.Hosting.Systemd.dll
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/Microsoft.Extensions.Hosting.WindowsServices.dll
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/System.ServiceProcess.ServiceController.dll
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/runtimes/win/lib/net10.0/System.ServiceProcess.ServiceController.dll
+/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/bin/Release/net10.0/publish/GoIpSmsServer.xml

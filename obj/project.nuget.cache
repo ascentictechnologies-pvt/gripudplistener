@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "zTH2z3xDKIo=",
+  "success": true,
+  "projectFilePath": "/Users/nagesh/Documents/Ascentic/Work/AT_Products/GoIPUDPListner/GoIpSmsServer/GoIpSmsServer.csproj",
+  "expectedPackageFiles": [
+    "/Users/nagesh/.nuget/packages/microsoft.extensions.hosting.systemd/10.0.5/microsoft.extensions.hosting.systemd.10.0.5.nupkg.sha512",
+    "/Users/nagesh/.nuget/packages/microsoft.extensions.hosting.windowsservices/10.0.5/microsoft.extensions.hosting.windowsservices.10.0.5.nupkg.sha512",
+    "/Users/nagesh/.nuget/packages/system.serviceprocess.servicecontroller/10.0.5/system.serviceprocess.servicecontroller.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

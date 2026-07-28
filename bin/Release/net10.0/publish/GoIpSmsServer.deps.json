@@ -1,0 +1,83 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GoIpSmsServer/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Hosting.Systemd": "10.0.5",
+          "Microsoft.Extensions.Hosting.WindowsServices": "10.0.5"
+        },
+        "runtime": {
+          "GoIpSmsServer.dll": {}
+        }
+      },
+      "Microsoft.Extensions.Hosting.Systemd/10.0.5": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Hosting.Systemd.dll": {
+            "assemblyVersion": "10.0.0.5",
+            "fileVersion": "10.0.526.15411"
+          }
+        }
+      },
+      "Microsoft.Extensions.Hosting.WindowsServices/10.0.5": {
+        "dependencies": {
+          "System.ServiceProcess.ServiceController": "10.0.5"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Hosting.WindowsServices.dll": {
+            "assemblyVersion": "10.0.0.5",
+            "fileVersion": "10.0.526.15411"
+          }
+        }
+      },
+      "System.ServiceProcess.ServiceController/10.0.5": {
+        "runtime": {
+          "lib/net10.0/System.ServiceProcess.ServiceController.dll": {
+            "assemblyVersion": "10.0.0.5",
+            "fileVersion": "10.0.526.15411"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.ServiceProcess.ServiceController.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.5",
+            "fileVersion": "10.0.526.15411"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GoIpSmsServer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Extensions.Hosting.Systemd/10.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8ta1OeW0mUJvQueqYaAtEhlp3mfUNK9Lin9DN7KaQXhDxbekeSvdJxwA/PXdawoA5Lz+sFUMIKYsaNRECa/uHw==",
+      "path": "microsoft.extensions.hosting.systemd/10.0.5",
+      "hashPath": "microsoft.extensions.hosting.systemd.10.0.5.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Hosting.WindowsServices/10.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MGzm+eVrf1dviAygMKF72RlqQxawM4Y6ZzXlgj0stCr/6/FHqJ2QMfJzHe7IAYVhJdFQAzPI9UyqlXprxGGFLQ==",
+      "path": "microsoft.extensions.hosting.windowsservices/10.0.5",
+      "hashPath": "microsoft.extensions.hosting.windowsservices.10.0.5.nupkg.sha512"
+    },
+    "System.ServiceProcess.ServiceController/10.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-L7pataU51CVJkdfIxpH6wY1buML9zsi9ZVWYaCOLM1AMpd4wQ0StzbOb8OGZAfwCyK/oyKEYcCZrWAi4GgP3lg==",
+      "path": "system.serviceprocess.servicecontroller/10.0.5",
+      "hashPath": "system.serviceprocess.servicecontroller.10.0.5.nupkg.sha512"
+    }
+  }
+}
